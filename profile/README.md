@@ -22,9 +22,8 @@ We believe software should be clear, reliable, and respectful of the people who 
 
 | Product | What it does |
 | --- | --- |
-| [Airlink](https://airlink.praxelyn.com) | File sharing and transfer between devices. |
-| [Cryptora](https://cryptora.praxelyn.com) | File and folder encryption and decryption. |
-| [Klyra](https://klyra.praxelyn.com) | Password management. |
+| [Airlink](https://praxelyn.com/products/airlink) | File sharing and transfer between devices. |
+| [Cryptora](https://praxelyn.com/products/cryptora) | Password management. |
 
 Product availability and features may change as development continues. Visit each product's website for the latest information.
 
